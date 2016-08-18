@@ -1,5 +1,5 @@
 # Welcome to the RetroPieBits wiki!
-This isn't meant to duplicate of confuse issues, rather to summarize my experiences and hopefully get you running faster.
+This isn't meant to duplicate of confuse issues, rather to summarize my experiences and hopefully get you running faster. I was having issues finding out what people were running and how they set everything up.
 
 ## RetroPie
 To understand retropie you need to understand the layers. Like any modern project its a collection of independent projects.
