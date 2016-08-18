@@ -1,0 +1,1 @@
+I wanted an easy way to transfer the files to the pi as zips and then unzip over there, so that my transfer times were minimal. Ideally it would delete the file once done and then potentially place in a sub directory.
