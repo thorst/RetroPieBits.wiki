@@ -7,3 +7,5 @@ For #1, I tried to place the psx files into sub directories but then the cover a
 * created a folder `/home/pi/RetroPie/roms/states`
 * then `sudo nano /opt/retropie/configs/all/retroarch.cfg`
 * modify to read `savestate_directory = "/home/pi/RetroPie/roms/states"`
+
+For #2, I found out that in rgui, retroarchs gui, you can undo a saved state, if you overwrote yours by accident.
