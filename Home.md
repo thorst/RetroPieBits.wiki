@@ -27,3 +27,14 @@ From the command line to start Emulation Station again simply type `emulationsta
 
 ## Tweaking boarders
 I have a tv with 1080i and 720p. It tends to go to 720, I'm guessing that's the reason I had unacceptable boarders. Play with the file via ftp or ssh and then remotely issue reboots. While your playing with it you will go off the screen and not be able to see the entire file to modify it.
+
+## Controller Commands
+Hotkeys | Action
+| :---: | :---: |
+Select+Start | Exit
+Select+Right Shoulder | Save
+Select+Left Shoulder | Load
+Select+Right | Input State Slot Increase
+Select+Left | Input State Slot Decrease 
+Select+X | RGUI Menu
+Select+B | Reset
